@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 148" width="680" height="148" role="img" aria-label="Diamonds are forever — 0x539">
+  <defs>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11141a"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="diamondTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#f5d061"/>
+    </linearGradient>
+    <linearGradient id="diamondFacet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff85c0"/>
+      <stop offset="50%" stop-color="#f43f8e"/>
+      <stop offset="100%" stop-color="#831843"/>
+    </linearGradient>
+    <linearGradient id="diamondGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#b48322"/>
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#d4af37" stop-opacity="0.7"/>
+      <stop offset="65%" stop-color="#f43f8e" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#f43f8e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sparkle { animation: twink 3.8s ease-in-out infinite; }
+    @keyframes twink {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- Sleek Dark Card Container -->
+  <rect x="1" y="1" width="678" height="146" rx="10" fill="url(#qBg)" stroke="#262c36" stroke-width="1.2"/>
+
+  <!-- Subtle Left Accent Strip -->
+  <rect x="1" y="24" width="3" height="100" rx="1.5" fill="url(#diamondFacet)"/>
+
+  <!-- Minimalist Faceted Diamond Mark (Left) -->
+  <g transform="translate(64, 72)">
+    <!-- Crown Left / Center / Right -->
+    <polygon points="-20,-6 -11,-17 0,-17 -7,-6" fill="url(#diamondTop)"/>
+    <polygon points="-7,-6 0,-17 7,-6" fill="#ffffff"/>
+    <polygon points="7,-6 0,-17 11,-17 20,-6" fill="url(#diamondGold)"/>
+    <!-- Pavilion Left / Center / Right -->
+    <polygon points="-20,-6 -7,-6 0,19" fill="#94a3b8"/>
+    <polygon points="-7,-6 7,-6 0,19" fill="url(#diamondFacet)"/>
+    <polygon points="7,-6 20,-6 0,19" fill="#b48322"/>
+    <!-- Facet Wire Outline -->
+    <polygon points="-20,-6 -11,-17 11,-17 20,-6 0,19" fill="none" stroke="#f8fafc" stroke-opacity="0.4" stroke-width="0.9"/>
+    <line x1="-20" y1="-6" x2="20" y2="-6" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.8"/>
+    <!-- Tiny Specular Glint Star -->
+    <g class="sparkle" transform="translate(15, -18)">
+      <path d="M 0,-5 L 1,-1 L 5,0 L 1,1 L 0,5 L -1,1 L -5,0 L -1,-1 Z" fill="#fef08a"/>
+    </g>
+  </g>
+
+  <!-- Opening & Closing Styled Quote Marks -->
+  <text x="116" y="64" font-family="'Georgia', 'Times New Roman', serif" font-size="38" font-weight="700" fill="#d4af37" fill-opacity="0.85">“</text>
+  <text x="466" y="64" font-family="'Georgia', 'Times New Roman', serif" font-size="38" font-weight="700" fill="#f43f8e" fill-opacity="0.85">”</text>
+
+  <!-- Main Quote -->
+  <text x="142" y="62" font-family="'Georgia', 'Times New Roman', serif" font-size="27" font-style="italic" font-weight="600" fill="#f0f6fc" letter-spacing="0.6">
+    Diamonds are forever.
+  </text>
+
+  <!-- Subtle Hairline -->
+  <line x1="142" y1="80" x2="540" y2="80" stroke="url(#accentRule)" stroke-width="1"/>
+
+  <!-- Deep Sub-thought -->
+  <text x="142" y="103" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="12.5" fill="#8b949e" letter-spacing="0.8">
+    pressure makes the edge  ·  built to outlast the noise
+  </text>
+
+  <!-- Signature Tag -->
+  <text x="646" y="128" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Courier New', monospace" font-size="12" fill="#d4af37" letter-spacing="1.6">
+    — 0x539
+  </text>
+</svg>
