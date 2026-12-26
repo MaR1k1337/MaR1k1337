@@ -1,208 +1,175 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 168" width="680" height="168" role="img" aria-label="Diamonds are forever — Alexander Gumuchian">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 162" width="680" height="162" role="img" aria-label="Diamonds are forever — Alexander Gumuchian">
   <defs>
-    <!-- Quiet Monochrome Darkroom Surface -->
-    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b0e14"/>
-      <stop offset="55%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#10151e"/>
+    <!-- Moody Northern Winter Twilight Sky (from Variant 03) -->
+    <linearGradient id="v13Sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141e29"/>
+      <stop offset="52%" stop-color="#0d131b"/>
+      <stop offset="100%" stop-color="#080c12"/>
     </linearGradient>
 
-    <radialGradient id="glassHalo" cx="15%" cy="50%" r="28%">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.14"/>
-      <stop offset="60%" stop-color="#cbd5e1" stop-opacity="0.03"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <!-- Cold Moonlit Frost Halo Behind Spinning Vinyl -->
+    <radialGradient id="v13Moon" cx="84%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.18"/>
+      <stop offset="52%" stop-color="#7dd3fc" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080c12" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Brushed Silver Hourglass Metal -->
-    <linearGradient id="capMetal" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#475569"/>
-      <stop offset="30%" stop-color="#e2e8f0"/>
-      <stop offset="65%" stop-color="#94a3b8"/>
-      <stop offset="100%" stop-color="#334155"/>
+    <!-- Playback Time Scrubber Gradient -->
+    <linearGradient id="v13Bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f8e"/>
+      <stop offset="55%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
 
-    <!-- Frosted Diamond Sand Gradient -->
-    <linearGradient id="sandFill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#e0f2fe"/>
-      <stop offset="45%" stop-color="#7dd3fc"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
+    <!-- Matte Vinyl Record Gradient -->
+    <radialGradient id="v13Vinyl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="35%" stop-color="#0a0e14"/>
+      <stop offset="72%" stop-color="#141c26"/>
+      <stop offset="100%" stop-color="#080c12"/>
+    </radialGradient>
 
-    <!-- Subtle Hairline Accent -->
-    <linearGradient id="thinRule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.7"/>
-      <stop offset="65%" stop-color="#cbd5e1" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Subtle Silver-Halide Grain -->
-    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/>
+    <!-- Subtle Analog Winter Film Grain -->
+    <filter id="v13Grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch" result="n"/>
       <feColorMatrix type="saturate" values="0" in="n" result="g"/>
       <feComponentTransfer in="g">
-        <feFuncA type="linear" slope="0.045"/>
+        <feFuncA type="linear" slope="0.048"/>
       </feComponentTransfer>
     </filter>
 
-    <!-- Soft Ice Glow for Sand & Sparkles -->
-    <filter id="iceGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="1.8" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <!-- Exact Clip Paths for Upper & Lower Glass Bulbs -->
-    <clipPath id="topBulbClip">
-      <path d="M -21,-42 C -21,-17 -6,-7 0,-1 C 6,-7 21,-17 21,-42 Z"/>
-    </clipPath>
-    <clipPath id="botBulbClip">
-      <path d="M -21,42 C -21,17 -6,7 0,1 C 6,7 21,17 21,42 Z"/>
-    </clipPath>
-    <clipPath id="outerClip">
-      <rect x="1" y="1" width="678" height="166" rx="10"/>
+    <clipPath id="v13Clip">
+      <rect x="1" y="1" width="678" height="160" rx="14"/>
     </clipPath>
   </defs>
 
   <style>
-    .top-sand {
-      animation: drainSand 10s linear infinite;
+    .v13-spin {
+      transform-origin: 622px 81px;
+      animation: spinSlow 16s linear infinite;
     }
-    .bot-sand {
-      animation: fillSand 10s linear infinite;
+    .v13-play {
+      animation: playProgress 14s ease-in-out infinite;
     }
-    .stream-line {
-      stroke-dasharray: 2 3;
-      animation: flowStream 0.7s linear infinite;
+    .v13-sand {
+      stroke-dasharray: 1.5 2.5;
+      animation: sandFlow 0.75s linear infinite;
     }
-    .grain-1 { animation: dropGrain 1.3s linear 0.0s infinite; }
-    .grain-2 { animation: dropGrain 1.3s linear 0.45s infinite; }
-    .grain-3 { animation: dropGrain 1.3s linear 0.9s infinite; }
-    .twinkle { animation: spark 3.4s ease-in-out infinite; }
+    .v13-dot {
+      animation: pulseDot 2.2s ease-in-out infinite;
+    }
+    .snow-1 { animation: snowDrift 7.4s linear 0.0s infinite; }
+    .snow-2 { animation: snowDrift 9.2s linear 1.7s infinite; }
+    .snow-3 { animation: snowDrift 6.8s linear 3.2s infinite; }
+    .snow-4 { animation: snowDrift 8.6s linear 0.9s infinite; }
+    .snow-5 { animation: snowDrift 7.9s linear 2.5s infinite; }
+    .snow-6 { animation: snowDrift 10.0s linear 4.1s infinite; }
+    .snow-7 { animation: snowDrift 8.3s linear 5.2s infinite; }
 
-    @keyframes drainSand {
-      0%   { transform: translateY(0px); opacity: 0.95; }
-      86%  { transform: translateY(34px); opacity: 0.92; }
-      94%  { transform: translateY(38px); opacity: 0; }
-      96%  { transform: translateY(0px); opacity: 0; }
-      100% { transform: translateY(0px); opacity: 0.95; }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
     }
-    @keyframes fillSand {
-      0%   { transform: translateY(28px); opacity: 0.95; }
-      86%  { transform: translateY(0px); opacity: 0.95; }
-      94%  { transform: translateY(0px); opacity: 0; }
-      96%  { transform: translateY(28px); opacity: 0; }
-      100% { transform: translateY(28px); opacity: 0.95; }
+    @keyframes playProgress {
+      0%   { width: 24px; }
+      88%  { width: 414px; }
+      100% { width: 24px; }
     }
-    @keyframes flowStream {
+    @keyframes sandFlow {
       from { stroke-dashoffset: 0; }
-      to   { stroke-dashoffset: -10; }
+      to   { stroke-dashoffset: -8; }
     }
-    @keyframes dropGrain {
-      0%   { transform: translateY(0px); opacity: 0; }
-      15%  { opacity: 1; }
-      85%  { opacity: 0.9; }
-      100% { transform: translateY(34px); opacity: 0; }
-    }
-    @keyframes spark {
-      0%, 100% { opacity: 0.3; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.4; }
       50%      { opacity: 1; }
+    }
+    @keyframes snowDrift {
+      0%   { transform: translate(0px, -14px); opacity: 0; }
+      16%  { opacity: 0.76; }
+      84%  { opacity: 0.52; }
+      100% { transform: translate(-18px, 178px); opacity: 0; }
     }
   </style>
 
-  <g clip-path="url(#outerClip)">
-    <!-- Background -->
-    <rect x="0" y="0" width="680" height="168" fill="url(#bgCard)"/>
-    <rect x="0" y="0" width="680" height="168" fill="url(#glassHalo)"/>
+  <g clip-path="url(#v13Clip)">
+    <!-- Winter Twilight Sky & Lunar Mist -->
+    <rect x="0" y="0" width="680" height="162" fill="url(#v13Sky)"/>
+    <rect x="0" y="0" width="680" height="162" fill="url(#v13Moon)"/>
 
-    <!-- Minimal Print-Grid Corner Marks -->
-    <g stroke="#94a3b8" stroke-opacity="0.16" stroke-width="0.8">
-      <line x1="16" y1="0" x2="16" y2="168"/>
-      <line x1="664" y1="0" x2="664" y2="168"/>
-      <line x1="0" y1="14" x2="680" y2="14"/>
-      <line x1="0" y1="154" x2="680" y2="154"/>
+    <!-- Atmospheric Bare Winter Tree Branches Along Upper Canopy -->
+    <g fill="none" stroke="#05080d" stroke-linecap="round" stroke-opacity="0.78">
+      <!-- Top-left subtle branches -->
+      <path d="M -8,8 Q 62,14 128,36 M 48,16 Q 78,2 114,-2 M 86,24 Q 124,16 164,22" stroke-width="2.2"/>
+      <path d="M 128,36 Q 162,32 198,44 M 164,22 Q 194,14 228,18" stroke-width="1.1"/>
+      <!-- Top-center-right delicate twigs -->
+      <path d="M 688,10 Q 610,16 544,40 M 634,16 Q 598,2 560,-2 M 586,26 Q 548,16 504,24" stroke-width="2.1"/>
+      <path d="M 544,40 Q 510,36 476,48 M 504,24 Q 470,12 438,18" stroke-width="1.05"/>
     </g>
 
-    <!-- ================= ANIMATED HOURGLASS CENTERPIECE (LEFT) ================= -->
-    <g transform="translate(88, 84)">
-      <!-- Twin Chrome Support Pillars -->
-      <line x1="-25" y1="-44" x2="-25" y2="44" stroke="#64748b" stroke-width="1.4"/>
-      <line x1="25" y1="-44" x2="25" y2="44" stroke="#64748b" stroke-width="1.4"/>
-      <line x1="-24.4" y1="-44" x2="-24.4" y2="44" stroke="#e2e8f0" stroke-opacity="0.45" stroke-width="0.6"/>
+    <!-- Distant Misty Winter Ridge Along Bottom Edge -->
+    <path d="M 0,162 L 0,138 Q 130,122 270,136 T 530,130 T 680,142 L 680,162 Z" fill="#05080d" fill-opacity="0.65"/>
 
-      <!-- Glass Bulb Interior Subtle Tint -->
-      <path d="M -21,-42 C -21,-17 -6,-7 0,-1 C 6,-7 21,-17 21,-42 Z" fill="#ffffff" fill-opacity="0.035"/>
-      <path d="M -21,42 C -21,17 -6,7 0,1 C 6,7 21,17 21,42 Z" fill="#7dd3fc" fill-opacity="0.03"/>
-
-      <!-- Animated Upper Sand Reservoir -->
-      <g clip-path="url(#topBulbClip)">
-        <g class="top-sand">
-          <path d="M -24,-30 Q 0,-26 24,-30 L 24,2 L -24,2 Z" fill="url(#sandFill)" fill-opacity="0.82"/>
-          <path d="M -22,-30 Q 0,-26 22,-30" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1"/>
-        </g>
-      </g>
-
-      <!-- Animated Falling Diamond-Sand Stream & Individual Grains -->
-      <g filter="url(#iceGlow)">
-        <line x1="0" y1="1" x2="0" y2="39" stroke="#bae6fd" stroke-width="1.2" stroke-opacity="0.75" class="stream-line"/>
-        <circle cx="0" cy="3" r="1.1" fill="#ffffff" class="grain-1"/>
-        <circle cx="-0.4" cy="4" r="0.9" fill="#7dd3fc" class="grain-2"/>
-        <circle cx="0.4" cy="2" r="1.0" fill="#e0f2fe" class="grain-3"/>
-      </g>
-
-      <!-- Animated Bottom Sand Mound -->
-      <g clip-path="url(#botBulbClip)">
-        <g class="bot-sand">
-          <path d="M -24,44 L -24,30 Q 0,8 24,30 L 24,44 Z" fill="url(#sandFill)" fill-opacity="0.85"/>
-          <path d="M -18,32 Q 0,13 18,32" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="0.9"/>
-        </g>
-      </g>
-
-      <!-- Crisp Hourglass Glass Outlines & Curved Specular Reflections -->
-      <path d="M -21,-42 C -21,-17 -6,-7 0,0 C -6,7 -21,17 -21,42 M 21,-42 C 21,-17 6,-7 0,0 C 6,7 21,17 21,42" fill="none" stroke="#cbd5e1" stroke-opacity="0.72" stroke-width="1.2"/>
-      <!-- Curved Glass Highlights -->
-      <path d="M -16,-36 C -15,-22 -9,-14 -4,-8" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round"/>
-      <path d="M -16,35 C -15,22 -9,14 -4,8" fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1" stroke-linecap="round"/>
-
-      <!-- Sculpted Brushed Silver Top & Bottom Caps -->
-      <rect x="-30" y="-49" width="60" height="4.5" rx="2" fill="url(#capMetal)"/>
-      <rect x="-26" y="-44.5" width="52" height="2.8" rx="1" fill="#334155"/>
-      <rect x="-26" y="41.7" width="52" height="2.8" rx="1" fill="#334155"/>
-      <rect x="-30" y="44.5" width="60" height="4.5" rx="2" fill="url(#capMetal)"/>
-
-      <!-- Tiny Diamond Glint Star Near Hourglass Neck -->
-      <g class="twinkle" transform="translate(17, -14)" filter="url(#iceGlow)">
-        <path d="M 0,-5 L 0.9,-0.9 L 5,0 L 0.9,0.9 L 0,5 L -0.9,0.9 L -5,0 L -0.9,-0.9 Z" fill="#ffffff"/>
-      </g>
+    <!-- Gently Drifting Winter Frost / Snow Particles -->
+    <g fill="#e0f2fe">
+      <circle cx="96"  cy="8"  r="1.3" class="snow-1"/>
+      <circle cx="218" cy="4"  r="1.0" class="snow-2"/>
+      <circle cx="336" cy="10" r="1.4" class="snow-3"/>
+      <circle cx="446" cy="6"  r="1.0" class="snow-4"/>
+      <circle cx="524" cy="12" r="1.2" class="snow-5"/>
+      <circle cx="586" cy="4"  r="1.1" class="snow-6"/>
+      <circle cx="164" cy="10" r="0.9" class="snow-7"/>
     </g>
 
-    <!-- Vertical Hairline Divider -->
-    <line x1="156" y1="34" x2="156" y2="134" stroke="#242b35" stroke-width="1"/>
-
-    <!-- ================= QUIET EDITORIAL QUOTE LOCKUP ================= -->
-    <!-- Subtle Infinity Glyph Above/Beside -->
-    <g transform="translate(192, 46)">
-      <path d="M 0,0 C 0,-5.5 8.5,-5.5 13,0 C 17.5,5.5 26,5.5 26,0 C 26,-5.5 17.5,-5.5 13,0 C 8.5,5.5 0,5.5 0,0 Z" fill="none" stroke="#7dd3fc" stroke-opacity="0.72" stroke-width="1.4"/>
+    <!-- Spinning Matte Vinyl Record Peeking From Right Edge -->
+    <g class="v13-spin" opacity="0.92">
+      <circle cx="622" cy="81" r="65" fill="url(#v13Vinyl)" stroke="#293548" stroke-width="1"/>
+      <circle cx="622" cy="81" r="55" fill="none" stroke="#ffffff" stroke-opacity="0.065" stroke-width="0.8"/>
+      <circle cx="622" cy="81" r="45" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="0.8"/>
+      <circle cx="622" cy="81" r="35" fill="none" stroke="#7dd3fc" stroke-opacity="0.1" stroke-width="0.8"/>
+      <!-- Frosty Lunar Specular Light Wedge -->
+      <path d="M 622,81 L 579,33 A 65,65 0 0,1 638,18 Z" fill="#e0f2fe" fill-opacity="0.055"/>
+      <path d="M 622,81 L 665,129 A 65,65 0 0,1 606,144 Z" fill="#7dd3fc" fill-opacity="0.045"/>
+      <!-- Vinyl Center Label -->
+      <circle cx="622" cy="81" r="20" fill="#121822" stroke="#f43f8e" stroke-opacity="0.62" stroke-width="1.1"/>
+      <circle cx="622" cy="81" r="3.6" fill="#080c12" stroke="#7dd3fc" stroke-width="0.95"/>
     </g>
 
-    <!-- Restrained Editorial Quote (Refined Size, Crisp Typography) -->
-    <text x="190" y="90" font-family="'Georgia', 'Times New Roman', serif" font-size="29" font-style="italic" font-weight="500" fill="#f0f6fc" letter-spacing="0.8">
-      <tspan fill="#7dd3fc" font-style="normal" font-size="31">“</tspan> Diamonds are forever. <tspan fill="#7dd3fc" font-style="normal" font-size="31">”</tspan>
+    <!-- Top Micro Status Row with Animated Mini Hourglass -->
+    <g transform="translate(32, 36)">
+      <g transform="translate(6, -3)">
+        <line x1="-5" y1="-8" x2="5" y2="-8" stroke="#cbd5e1" stroke-width="1.2"/>
+        <line x1="-5" y1="8" x2="5" y2="8" stroke="#cbd5e1" stroke-width="1.2"/>
+        <path d="M -4,-7 C -4,-2 0,-1 0,0 C 0,1 -4,2 -4,7 M 4,-7 C 4,-2 0,-1 0,0 C 0,1 4,2 4,7" fill="none" stroke="#e2e8f0" stroke-width="0.9"/>
+        <polygon points="-3,-5 3,-5 0,-1" fill="#7dd3fc" fill-opacity="0.85"/>
+        <line x1="0" y1="0" x2="0" y2="7" stroke="#bae6fd" stroke-width="0.9" class="v13-sand"/>
+        <polygon points="-3,7 3,7 0,4" fill="#7dd3fc" fill-opacity="0.85"/>
+      </g>
+      <circle cx="24" cy="-3" r="2.6" fill="#f43f8e" class="v13-dot"/>
+      <text x="35" y="1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#94a3b8" letter-spacing="1.8">NOW PLAYING  ·  TIME → ∞</text>
+    </g>
+
+    <!-- Main Editorial Serif Quote -->
+    <text x="32" y="85" font-family="'Georgia', 'Times New Roman', serif" font-size="30" font-style="italic" fill="#f8fafc" letter-spacing="0.6">
+      “Diamonds are forever.”
     </text>
 
-    <!-- Thin Tapered Ice Divider -->
-    <rect x="192" y="106" width="438" height="1" fill="url(#thinRule)"/>
-
-    <!-- Author Attribution -->
-    <text x="630" y="131" text-anchor="end" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-style="italic" fill="#94a3b8" letter-spacing="1.4">
-      — Alexander Gumuchian
+    <!-- Artist Credit -->
+    <text x="32" y="109" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#cbd5e1" fill-opacity="0.82" letter-spacing="1.2">
+      Alexander Gumuchian
     </text>
 
-    <!-- Delicate Film Grain -->
-    <rect x="0" y="0" width="680" height="168" filter="url(#grain)" pointer-events="none"/>
+    <!-- Animated Time-To-Infinity Scrubber Bar -->
+    <g transform="translate(32, 133)">
+      <text x="0" y="4" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#94a3b8">0:00</text>
+      <rect x="38" y="-1" width="414" height="3" rx="1.5" fill="#1e293b"/>
+      <rect x="38" y="-1" width="140" height="3" rx="1.5" fill="url(#v13Bar)" class="v13-play"/>
+      <text x="464" y="4" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#7dd3fc">∞</text>
+    </g>
+
+    <!-- Analog Film Grain Overlay -->
+    <rect x="0" y="0" width="680" height="162" filter="url(#v13Grain)" pointer-events="none"/>
   </g>
 
-  <!-- Crisp Hairline Border -->
-  <rect x="1" y="1" width="678" height="166" rx="10" fill="none" stroke="#232933" stroke-width="1.2"/>
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="678" height="160" rx="14" fill="none" stroke="#1f2a38" stroke-width="1.2"/>
 </svg>
