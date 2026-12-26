@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 184" width="860" height="184" role="img" aria-label="MaR1k1337">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 188" width="860" height="188" role="img" aria-label="MaR1k1337">
   <defs>
-    <!-- Witcher Gold Sword Gradients -->
-    <linearGradient id="goldUpper" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#b48322"/>
-      <stop offset="28%" stop-color="#fef08a"/>
-      <stop offset="62%" stop-color="#f5d061"/>
-      <stop offset="100%" stop-color="#d4af37"/>
+    <!-- Cold Forged Witcher 3 Silver Sword Gradients -->
+    <linearGradient id="silverUpper" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="28%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
     </linearGradient>
-    <linearGradient id="goldLower" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#785010"/>
-      <stop offset="45%" stop-color="#c89624"/>
-      <stop offset="100%" stop-color="#8a611c"/>
+    <linearGradient id="silverLower" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="45%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#475569"/>
     </linearGradient>
-    <linearGradient id="goldGuard" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#fef08a"/>
-      <stop offset="45%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#785010"/>
+    <linearGradient id="darkSteelGuard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="45%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
     </linearGradient>
     <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#fffbeb" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
@@ -34,6 +34,23 @@
       <stop offset="100%" stop-color="#e11d74"/>
     </linearGradient>
 
+    <!-- Neon Glow Filter for Witcher 3 Signs & Blade Runes -->
+    <filter id="signGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="runeGlow" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
     <clipPath id="witcherBladeClip">
       <polygon points="224,116 690,117.5 722,122 690,126.5 224,128"/>
     </clipPath>
@@ -41,16 +58,19 @@
 
   <style>
     .title { fill: #f0f6fc; }
-    .sub { fill: #8b949e; }
     .rule { stroke: #30363d; }
     .maple { fill: #d80621; }
-    .sign { fill: none; stroke: #d4af37; stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; opacity: 0.78; }
+
+    .sign-base { fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .aard  { stroke: #38bdf8; animation: signBreath 3.6s ease-in-out 0.0s infinite; }
+    .yrden { stroke: #c084fc; animation: signBreath 3.6s ease-in-out 0.7s infinite; }
+    .igni  { stroke: #fb7185; animation: signBreath 3.6s ease-in-out 1.4s infinite; }
+    .quen  { stroke: #facc15; animation: signBreath 3.6s ease-in-out 2.1s infinite; }
+    .axii  { stroke: #4ade80; animation: signBreath 3.6s ease-in-out 2.8s infinite; }
 
     @media (prefers-color-scheme: light) {
       .title { fill: #1f2328; }
-      .sub { fill: #57606a; }
       .rule { stroke: #d0d7de; }
-      .sign { stroke: #9a6d14; opacity: 0.9; }
     }
 
     .glint {
@@ -61,6 +81,10 @@
       58% { opacity: 1; }
       90%, 100% { transform: translateX(740px); opacity: 0; }
     }
+    @keyframes signBreath {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
   </style>
 
   <!-- Minimalist Wordmark -->
@@ -68,16 +92,11 @@
 
   <!-- Signature Pink Ribbed Knit Beanie Perched on the M -->
   <g transform="translate(268, 41) rotate(-17) scale(0.95)">
-    <!-- Beanie Crown Dome -->
     <path d="M -18,2 C -18,-15 -10,-23 0,-23 C 10,-23 18,-15 18,2 Z" fill="url(#beanieDome)" stroke="#9d174d" stroke-width="0.9"/>
-    <!-- Ribbed Knit Vertical Lines on Crown -->
     <path d="M -11,-17 Q -12,-7 -11,1 M -5,-22 Q -5,-10 -5,1 M 1,-22.5 Q 1,-10 1,1 M 7,-21.5 Q 7,-10 7,1 M 13,-16 Q 13,-7 12,1" fill="none" stroke="#9d174d" stroke-opacity="0.48" stroke-width="1"/>
-    <!-- Folded Ribbed Cuff -->
     <path d="M -21,0 Q 0,-4 21,0 L 20,10 Q 0,6 -20,10 Z" fill="url(#beanieCuff)" stroke="#9d174d" stroke-width="0.9"/>
-    <!-- Cuff Vertical Ribs -->
     <path d="M -15,0 L -14.5,9 M -9,-1 L -9,8 M -3,-1.5 L -3,7.5 M 3,-1.5 L 3,7.5 M 9,-1 L 9,8 M 15,0 L 14.5,9" fill="none" stroke="#9d174d" stroke-opacity="0.42" stroke-width="1"/>
-    <!-- Tiny Minimal Streetwear Label Patch on Cuff -->
-    <rect x="6" y="2.2" width="7.5" height="4.2" rx="0.8" fill="#161b22" stroke="#f5d061" stroke-width="0.5"/>
+    <rect x="6" y="2.2" width="7.5" height="4.2" rx="0.8" fill="#161b22" stroke="#e2e8f0" stroke-width="0.5"/>
   </g>
 
   <!-- Crisp Minimal Canadian Maple Leaf (top-right of 7) -->
@@ -85,67 +104,67 @@
     <path class="maple" d="M -12,-4 L -21,-26 L -13,-24 L 0,-52 L 13,-24 L 21,-26 L 12,-4 L 25,-16 L 27,-8 L 49,-15 L 41,1 L 45,9 L 21,17 L 24,26 L 2.5,22 L 3,48 L -3,48 L -2.5,22 L -24,26 L -21,17 L -45,9 L -41,1 L -49,-15 L -27,-8 L -25,-16 Z"/>
   </g>
 
-  <!-- Hairline Extensions Flanking the Witcher Sword -->
+  <!-- Hairline Extensions Flanking the Witcher Silver Sword -->
   <line x1="48" y1="122" x2="122" y2="122" class="rule" stroke-width="1"/>
   <line x1="736" y1="122" x2="812" y2="122" class="rule" stroke-width="1"/>
 
-  <!-- ================= GOLDEN WITCHER 3 SILVER SWORD ================= -->
-  <!-- Flared Wolf-School Fishtail Pommel -->
-  <path d="M 134,114 L 144,117 L 154,118.5 L 154,125.5 L 144,127 L 134,130 L 139,122 Z" fill="url(#goldGuard)" stroke="#422006" stroke-width="0.7"/>
-  <circle cx="144" cy="122" r="1.8" fill="#f43f8e"/>
+  <!-- ================= FORGED WITCHER 3 SILVER SWORD ================= -->
+  <!-- Flared Wolf-School Fishtail Pommel (Brushed Steel) -->
+  <path d="M 134,114 L 144,117 L 154,118.5 L 154,125.5 L 144,127 L 134,130 L 139,122 Z" fill="url(#darkSteelGuard)" stroke="#0f172a" stroke-width="0.7"/>
+  <circle cx="144" cy="122" r="1.7" fill="#7dd3fc"/>
 
-  <!-- Waisted Witcher Hand-and-a-Half Wrapped Grip -->
-  <path d="M 154,118.8 Q 181,120.2 208,118.2 L 208,125.8 Q 181,123.8 154,125.2 Z" fill="#1f171c" stroke="#785010" stroke-width="0.8"/>
-  <!-- Gold Wire Cross-Wrap on Grip -->
-  <path d="M 160,119 L 164,125 M 168,119.3 L 172,124.7 M 189,119.3 L 193,124.7 M 197,118.8 L 201,125.2" stroke="#d4af37" stroke-width="1" stroke-opacity="0.85"/>
-  <!-- Raised Gold Center Grip Ring (Witcher 3 Style) -->
-  <rect x="178.5" y="117.8" width="4.5" height="8.4" rx="1" fill="url(#goldGuard)" stroke="#422006" stroke-width="0.5"/>
+  <!-- Waisted Witcher Hand-and-a-Half Wrapped Dark Leather Grip -->
+  <path d="M 154,118.8 Q 181,120.2 208,118.2 L 208,125.8 Q 181,123.8 154,125.2 Z" fill="#161b22" stroke="#475569" stroke-width="0.8"/>
+  <!-- Silver Wire Cross-Wrap on Grip -->
+  <path d="M 160,119 L 164,125 M 168,119.3 L 172,124.7 M 189,119.3 L 193,124.7 M 197,118.8 L 201,125.2" stroke="#94a3b8" stroke-width="1" stroke-opacity="0.85"/>
+  <!-- Raised Brushed-Steel Center Grip Ring -->
+  <rect x="178.5" y="117.8" width="4.5" height="8.4" rx="1" fill="url(#darkSteelGuard)" stroke="#0f172a" stroke-width="0.5"/>
 
-  <!-- Iconic Witcher 3 Forward-Swept V-Shaped Crossguard -->
-  <path d="M 206,117.5 L 236,99 L 243,101.5 L 222,117 L 222,127 L 243,142.5 L 236,145 L 206,126.5 Z" fill="url(#goldGuard)" stroke="#422006" stroke-width="0.8" stroke-linejoin="round"/>
-  <!-- Central Guard Collar & Glowing Accent -->
-  <polygon points="210,122 217,116.5 224,122 217,127.5" fill="url(#goldGuard)" stroke="#422006" stroke-width="0.7"/>
-  <polygon points="214,122 217,119.5 220,122 217,124.5" fill="#f43f8e"/>
+  <!-- Iconic Witcher 3 Forward-Swept V-Shaped Silver Crossguard -->
+  <path d="M 206,117.5 L 236,99 L 243,101.5 L 222,117 L 222,127 L 243,142.5 L 236,145 L 206,126.5 Z" fill="url(#darkSteelGuard)" stroke="#0f172a" stroke-width="0.8" stroke-linejoin="round"/>
+  <!-- Central Guard Collar & Frosted Ice Gem -->
+  <polygon points="210,122 217,116.5 224,122 217,127.5" fill="url(#darkSteelGuard)" stroke="#0f172a" stroke-width="0.7"/>
+  <polygon points="214,122 217,119.5 220,122 217,124.5" fill="#7dd3fc"/>
 
-  <!-- Golden Tapered Witcher Blade (Upper Bright + Lower Burnished Bevel) -->
-  <polygon points="224,116.5 690,118 722,122 224,122" fill="url(#goldUpper)"/>
-  <polygon points="224,122 722,122 690,126 224,127.5" fill="url(#goldLower)"/>
+  <!-- Cold Silver Tapered Witcher Blade (Upper Bright + Lower Steel Shadow Bevel) -->
+  <polygon points="224,116.5 690,118 722,122 224,122" fill="url(#silverUpper)"/>
+  <polygon points="224,122 722,122 690,126 224,127.5" fill="url(#silverLower)"/>
   <!-- Recessed Fuller -->
-  <path d="M 230,120.7 L 608,121.2 L 620,122 L 608,122.8 L 230,123.3 Z" fill="#3a2508" fill-opacity="0.7"/>
-  <!-- Subtle Etched Runes Along the Ricasso Fuller -->
-  <g stroke="#fef08a" stroke-width="0.85" stroke-opacity="0.75" fill="none">
+  <path d="M 230,120.7 L 608,121.2 L 620,122 L 608,122.8 L 230,123.3 Z" fill="#0f172a" fill-opacity="0.72"/>
+  <!-- Subtle Glowing Ice-Blue Witcher Runes Along the Ricasso Fuller -->
+  <g stroke="#7dd3fc" stroke-width="0.9" fill="none" filter="url(#runeGlow)">
     <path d="M 252,120.8 L 256,123.2 M 256,120.8 L 252,123.2"/>
     <path d="M 266,123.2 L 269,120.8 L 272,123.2"/>
     <path d="M 282,120.8 L 285,123.2 L 288,120.8"/>
     <path d="M 298,122 L 304,122 M 301,120.7 L 301,123.3"/>
   </g>
 
-  <!-- Animated Metallic Gold Sheen -->
+  <!-- Animated Metallic Silver Sheen -->
   <g clip-path="url(#witcherBladeClip)">
     <rect x="0" y="114" width="84" height="16" fill="url(#sheenGrad)" class="glint"/>
   </g>
 
-  <!-- ================= FIVE MINIMALIST WITCHER 3 SIGNS (CENTERED) ================= -->
-  <g transform="translate(0, 152)">
-    <!-- Aard -->
-    <g transform="translate(356, 0)">
-      <path class="sign" d="M 1,11 L 6,1 L 11,11 M 3.5,7.8 L 9.8,11"/>
+  <!-- ================= FIVE GLOWING CANONICAL WITCHER 3 SIGNS ================= -->
+  <g transform="translate(0, 154)" filter="url(#signGlow)">
+    <!-- Aard (Electric Sky Blue) -->
+    <g transform="translate(348, 0)">
+      <path class="sign-base aard" d="M 1,13 L 7,1 L 13,13 M 4,9.2 L 11.4,13"/>
     </g>
-    <!-- Yrden -->
-    <g transform="translate(390, 0)">
-      <path class="sign" d="M 2,1 L 10,1 L 2,11 L 10,11 Z"/>
+    <!-- Yrden (Arcane Purple) -->
+    <g transform="translate(386, 0)">
+      <path class="sign-base yrden" d="M 2,1 L 12,1 L 2,13 L 12,13 Z"/>
     </g>
-    <!-- Igni -->
-    <g transform="translate(424, 0)">
-      <path class="sign" d="M 1,11 L 6,1 L 11,11 L 4.5,11"/>
+    <!-- Igni (Ember Red) -->
+    <g transform="translate(423, 0)">
+      <path class="sign-base igni" d="M 1,13 L 7,1 L 13,13 L 5.2,13"/>
     </g>
-    <!-- Quen -->
-    <g transform="translate(458, 0)">
-      <path class="sign" d="M 1,1 L 11,1 L 6,11 Z M 3.6,5 L 8.4,5"/>
+    <!-- Quen (Shield Gold) -->
+    <g transform="translate(460, 0)">
+      <path class="sign-base quen" d="M 1,1 L 13,1 L 7,13 Z M 4.2,5.8 L 9.8,5.8"/>
     </g>
-    <!-- Axii -->
-    <g transform="translate(492, 0)">
-      <path class="sign" d="M 1,1 L 6,11 L 11,1 M 3.2,1 L 8.8,1"/>
+    <!-- Axii (Mind Emerald) -->
+    <g transform="translate(498, 0)">
+      <path class="sign-base axii" d="M 1,1 L 7,13 L 13,1 M 3.8,1 L 10.2,1"/>
     </g>
   </g>
 </svg>

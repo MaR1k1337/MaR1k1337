@@ -1,18 +1,23 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="MaR1k1337" width="100%" />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1100&color=7DD3FC&center=true&vCenter=true&width=480&lines=C%23+%2F+ASP.NET+Core+%26+Python+Developer;Learning+Windows+Driver+Development;3D+Modeling+in+Blender;09.02.07+%2F%2F+Open+to+Work" alt="Typing SVG" />
+  </a>
 </div>
 
-```nasm
+```asm
 section .rodata
-    id        equ 0x539
+    id           equ 0x539
+    open_to_work equ 1                  ; true
 
-    specialty db "Information Systems & Programming (09.02.07)", 0
-    core      db "C#", "ASP.NET Core", "Python", "HTML", "CSS", 0
-    database  db "MS SQL", "PostgreSQL", 0
-    tools     db "Visual Studio", "VS Code", "Blender", "Git", 0
+    specialty    db "Information Systems & Programming (09.02.07)", 0
+    core         db "C#", "ASP.NET Core", "Python", "HTML", "CSS", 0
+    database     db "MS SQL", "PostgreSQL", 0
+    tools        db "Visual Studio", "VS Code", "Blender", "Git", 0
 
-    focus     db "Driver development", 0
-    status    db "I'm writing code now in a way that will eventually become the absolute norm.", 0
+    focus        db "Driver development", 0
+    status       db "I'm writing code now in a way that will eventually become the absolute norm.", 0
 
 section .text
     global _MaR1k1337
@@ -20,6 +25,7 @@ section .text
 _MaR1k1337:
     mov     rax, id
     lea     rdi, [rel status]
+    mov     dl,  open_to_work           ; open to work = true
     ret
 ```
 
@@ -49,7 +55,7 @@ _MaR1k1337:
 ## 🔥 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MaR1k1337&theme=dark&hide_border=true&background=0d1117&ring=f43f8e&fire=f5d061&currStreakLabel=f5d061&sideLabels=e6edf3&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" alt="MaR1k1337 GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MaR1k1337&theme=dark&hide_border=true&background=0d1117&ring=f43f8e&fire=7dd3fc&currStreakLabel=7dd3fc&sideLabels=e6edf3&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" alt="MaR1k1337 GitHub Streak" />
 </div>
 
 ## 🐍 Contribution Snake
@@ -71,14 +77,14 @@ _MaR1k1337:
 ## 💎 Quote
 
 <div align="center">
-  <img src="./assets/quote.svg" alt="Diamonds are forever — Alexander Gumuchian" width="720" />
+  <img src="./assets/quote.svg" alt="Diamonds are forever — Alexander Gumuchian" width="760" />
 </div>
 
 <br />
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=MaR1k1337&color=f43f8e&style=flat-square&label=profile+views)
+![Profile views](https://komarev.com/ghpvc/?username=MaR1k1337&color=7dd3fc&style=flat-square&label=profile+views)
 
 **`silver for bugs · steel for drivers`**
 

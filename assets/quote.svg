@@ -1,134 +1,194 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 156" width="720" height="156" role="img" aria-label="Diamonds are forever — Alexander Gumuchian">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" width="760" height="236" role="img" aria-label="Diamonds are forever — Alexander Gumuchian">
   <defs>
-    <linearGradient id="cardSurface" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#11151d"/>
-      <stop offset="55%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#13111a"/>
+    <!-- Cold Monochrome / Silver-Halide Backdrop -->
+    <linearGradient id="posterBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a0e"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#090d13"/>
     </linearGradient>
 
-    <radialGradient id="prismGlow" cx="14%" cy="50%" r="34%">
-      <stop offset="0%" stop-color="#f43f8e" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#d4af37" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    <radialGradient id="iceMist" cx="38%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#cbd5e1" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#070a0e" stop-opacity="0"/>
     </radialGradient>
 
-    <linearGradient id="dCrownL" x1="0%" y1="0%" x2="100%" y2="100%">
+    <!-- Faceted Chrome Text Fill for DIAMONDS -->
+    <linearGradient id="chromeLetters" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#cbd5e1"/>
-    </linearGradient>
-    <linearGradient id="dCrownR" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fef08a"/>
-      <stop offset="100%" stop-color="#d4af37"/>
-    </linearGradient>
-    <linearGradient id="dPavC" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ff85c0"/>
-      <stop offset="55%" stop-color="#f43f8e"/>
-      <stop offset="100%" stop-color="#831843"/>
-    </linearGradient>
-    <linearGradient id="dPavL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#94a3b8"/>
-      <stop offset="100%" stop-color="#334155"/>
-    </linearGradient>
-    <linearGradient id="dPavR" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#eab308"/>
-      <stop offset="100%" stop-color="#784b0c"/>
+      <stop offset="22%" stop-color="#cbd5e1"/>
+      <stop offset="46%" stop-color="#64748b"/>
+      <stop offset="54%" stop-color="#f8fafc"/>
+      <stop offset="78%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
     </linearGradient>
 
-    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#f43f8e" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#f43f8e" stop-opacity="0"/>
+    <!-- Frosted Glass Shard Fill -->
+    <linearGradient id="glassShard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.22"/>
     </linearGradient>
 
-    <linearGradient id="diamondSheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="46%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
-      <stop offset="54%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
+    <!-- Subtle Analog Silver-Halide Grain -->
+    <filter id="filmGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="grayNoise"/>
+      <feComponentTransfer in="grayNoise">
+        <feFuncA type="linear" slope="0.065"/>
+      </feComponentTransfer>
+    </filter>
 
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="718" height="154" rx="12"/>
-    </clipPath>
-    <clipPath id="diamondClip">
-      <polygon points="-28,-8 -15,-23 15,-23 28,-8 0,26"/>
+    <!-- Soft Lens-Flare Star Glow -->
+    <filter id="flareGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Soft Frosted Blur for Editorial Stars -->
+    <filter id="starBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="0.9"/>
+    </filter>
+
+    <clipPath id="posterClip">
+      <rect x="1" y="1" width="758" height="234" rx="10"/>
     </clipPath>
   </defs>
 
   <style>
-    .glint-star { animation: twinkle 3.6s ease-in-out infinite; }
-    .glint-pass { animation: sheenMove 4.4s ease-in-out infinite; }
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.35; }
+    .flare-1 { animation: flareTwinkle 3.8s ease-in-out infinite; }
+    .flare-2 { animation: flareTwinkle 4.4s ease-in-out 1.7s infinite; }
+    .dust-a  { animation: dustPulse 3.2s ease-in-out infinite; }
+    .dust-b  { animation: dustPulse 4.1s ease-in-out 1.3s infinite; }
+    @keyframes flareTwinkle {
+      0%, 100% { opacity: 0.65; }
       50% { opacity: 1; }
     }
-    @keyframes sheenMove {
-      0%, 45% { transform: translateX(-65px); opacity: 0; }
-      60% { opacity: 1; }
-      90%, 100% { transform: translateX(65px); opacity: 0; }
+    @keyframes dustPulse {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.85; }
     }
   </style>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Base Surface & Subtle Ambient Prism Glow -->
-    <rect x="0" y="0" width="720" height="156" fill="url(#cardSurface)"/>
-    <rect x="0" y="0" width="720" height="156" fill="url(#prismGlow)"/>
+  <g clip-path="url(#posterClip)">
+    <!-- Pitch Charcoal Base + Cold Ice Haze -->
+    <rect x="0" y="0" width="760" height="236" fill="url(#posterBg)"/>
+    <rect x="0" y="0" width="760" height="236" fill="url(#iceMist)"/>
 
-    <!-- Ultra-Subtle Editorial Geometric Diamond Wireframe Watermark (Right) -->
-    <g transform="translate(642, 78)" fill="none" stroke-width="0.9">
-      <polygon points="-76,-22 -42,-62 42,-62 76,-22 0,72" stroke="#ffffff" stroke-opacity="0.045"/>
-      <line x1="-76" y1="-22" x2="76" y2="-22" stroke="#ffffff" stroke-opacity="0.045"/>
-      <polyline points="-42,-62 -24,-22 0,72 24,-22 42,-62" stroke="#d4af37" stroke-opacity="0.08"/>
-      <polyline points="-24,-22 0,-62 24,-22" stroke="#f43f8e" stroke-opacity="0.07"/>
+    <!-- Editorial Zine Print Registration Grid Lines -->
+    <g stroke="#cbd5e1" stroke-opacity="0.16" stroke-width="0.8">
+      <line x1="18" y1="0" x2="18" y2="236"/>
+      <line x1="742" y1="0" x2="742" y2="236"/>
+      <line x1="0" y1="16" x2="760" y2="16"/>
+      <line x1="0" y1="220" x2="760" y2="220"/>
     </g>
 
-    <!-- Faceted Brilliant-Cut Diamond Centerpiece (Left) -->
-    <g transform="translate(86, 76)">
-      <!-- Crown Facets -->
-      <polygon points="-28,-8 -15,-23 0,-23 -10,-8" fill="url(#dCrownL)"/>
-      <polygon points="-10,-8 0,-23 10,-8" fill="#ffffff"/>
-      <polygon points="10,-8 0,-23 15,-23 28,-8" fill="url(#dCrownR)"/>
-      <!-- Pavilion Facets -->
-      <polygon points="-28,-8 -10,-8 0,26" fill="url(#dPavL)"/>
-      <polygon points="-10,-8 10,-8 0,26" fill="url(#dPavC)"/>
-      <polygon points="10,-8 28,-8 0,26" fill="url(#dPavR)"/>
-      <!-- Crisp Facet Highlights -->
-      <polygon points="-28,-8 -15,-23 15,-23 28,-8 0,26" fill="none" stroke="#ffffff" stroke-opacity="0.48" stroke-width="0.9"/>
-      <line x1="-28" y1="-8" x2="28" y2="-8" stroke="#ffffff" stroke-opacity="0.6" stroke-width="0.8"/>
-      <polyline points="-10,-8 0,26 10,-8" fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.7"/>
-
-      <!-- Animated Prism Sheen Inside Diamond -->
-      <g clip-path="url(#diamondClip)">
-        <rect x="-20" y="-30" width="40" height="64" fill="url(#diamondSheen)" class="glint-pass"/>
-      </g>
-
-      <!-- Twin Micro Sparkles -->
-      <g class="glint-star" transform="translate(21, -24)">
-        <path d="M 0,-6.5 L 1.2,-1.2 L 6.5,0 L 1.2,1.2 L 0,6.5 L -1.2,1.2 L -6.5,0 L -1.2,-1.2 Z" fill="#fef08a"/>
-      </g>
-      <g class="glint-star" transform="translate(-24, 10) scale(0.55)">
-        <path d="M 0,-6 L 1.2,-1.2 L 6,0 L 1.2,1.2 L 0,6 L -1.2,1.2 L -6,0 L -1.2,-1.2 Z" fill="#ff85c0"/>
-      </g>
+    <!-- Shattered Chrome/Glass Shards Cutting In From Edges -->
+    <g>
+      <!-- Top-left shard -->
+      <polygon points="0,0 112,0 64,44 0,68" fill="url(#glassShard)" stroke="#e2e8f0" stroke-opacity="0.22" stroke-width="0.9"/>
+      <line x1="112" y1="0" x2="64" y2="44" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="0.8"/>
+      <!-- Bottom-left jagged shard -->
+      <polygon points="0,152 78,196 42,236 0,236" fill="url(#glassShard)" stroke="#e2e8f0" stroke-opacity="0.24" stroke-width="0.9"/>
+      <line x1="0" y1="152" x2="78" y2="196" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.8"/>
+      <!-- Right edge sharp crystal shard -->
+      <polygon points="760,36 694,92 732,164 760,148" fill="url(#glassShard)" stroke="#e2e8f0" stroke-opacity="0.2" stroke-width="0.9"/>
+      <line x1="760" y1="36" x2="694" y2="92" stroke="#7dd3fc" stroke-opacity="0.32" stroke-width="0.8"/>
     </g>
 
-    <!-- Vertical Hairline Separating Emblem & Quote -->
-    <line x1="146" y1="30" x2="146" y2="126" stroke="#262c36" stroke-width="1"/>
+    <!-- Subtle Atmospheric Etched Hourglass Silhouette (Right) -->
+    <g transform="translate(612, 114) rotate(14)" fill="none" stroke="#cbd5e1" stroke-opacity="0.18" stroke-width="1.2">
+      <!-- Frame caps & pillars -->
+      <line x1="-38" y1="-64" x2="38" y2="-64" stroke-width="2"/>
+      <line x1="-38" y1="64" x2="38" y2="64" stroke-width="2"/>
+      <line x1="-30" y1="-64" x2="-30" y2="64"/>
+      <line x1="30" y1="-64" x2="30" y2="64"/>
+      <!-- Glass bulbs -->
+      <path d="M -22,-60 C -22,-22 -4,-8 0,0 C 4,-8 22,-22 22,-60 Z" fill="#ffffff" fill-opacity="0.025"/>
+      <path d="M -22,60 C -22,22 -4,8 0,0 C 4,8 22,22 22,60 Z" fill="#7dd3fc" fill-opacity="0.03"/>
+      <!-- Subtle diamond sand pile & falling stream -->
+      <path d="M -14,56 Q 0,34 14,56 Z" fill="#7dd3fc" fill-opacity="0.14" stroke="none"/>
+      <line x1="0" y1="2" x2="0" y2="42" stroke="#e2e8f0" stroke-opacity="0.28" stroke-dasharray="1.5 3"/>
+    </g>
 
-    <!-- Editorial Serif Italic Quote with Inline Gold/Pink Quotation Marks -->
-    <text x="180" y="76" font-family="'Georgia', 'Times New Roman', serif" font-size="33" font-style="italic" font-weight="600" fill="#f0f6fc" letter-spacing="0.4"><tspan fill="#d4af37" font-style="normal" font-size="40" dy="-3">“</tspan><tspan dy="3"> Diamonds are forever. </tspan><tspan fill="#f43f8e" font-style="normal" font-size="40" dy="-3">”</tspan></text>
+    <!-- Subtle Frosted Gossamer Butterfly Silhouette (Bottom-Left) -->
+    <g transform="translate(106, 166) rotate(-18) scale(0.88)" fill="#94a3b8" fill-opacity="0.09" stroke="#cbd5e1" stroke-opacity="0.24" stroke-width="0.9">
+      <!-- Upper wings -->
+      <path d="M 0,0 C -14,-28 -48,-36 -54,-12 C -58,4 -30,12 0,4 Z"/>
+      <path d="M 0,0 C 14,-28 48,-36 54,-12 C 58,4 30,12 0,4 Z"/>
+      <!-- Lower wings -->
+      <path d="M 0,4 C -24,6 -42,26 -24,36 C -10,42 -2,22 0,10 Z"/>
+      <path d="M 0,4 C 24,6 42,26 24,36 C 10,42 2,22 0,10 Z"/>
+      <!-- Delicate wing veins -->
+      <path d="M 0,2 L -36,-12 M 0,2 L -28,-2 M 0,2 L 36,-12 M 0,2 L 28,-2" fill="none" stroke="#7dd3fc" stroke-opacity="0.22" stroke-width="0.7"/>
+      <line x1="0" y1="-10" x2="0" y2="18" stroke="#e2e8f0" stroke-opacity="0.45" stroke-width="1.3"/>
+    </g>
 
-    <!-- Sleek Gold-to-Pink Accent Divider -->
-    <rect x="204" y="96" width="460" height="1.4" rx="0.7" fill="url(#ruleGrad)"/>
+    <!-- Sparkling Diamond Jacket Bokeh Dust -->
+    <g>
+      <circle cx="152" cy="48" r="1.4" fill="#ffffff" class="dust-a"/>
+      <circle cx="196" cy="182" r="1.2" fill="#7dd3fc" class="dust-b"/>
+      <circle cx="240" cy="42" r="1.0" fill="#cbd5e1" class="dust-b"/>
+      <circle cx="524" cy="54" r="1.5" fill="#7dd3fc" class="dust-a"/>
+      <circle cx="556" cy="176" r="1.1" fill="#ffffff" class="dust-b"/>
+      <circle cx="670" cy="58" r="1.3" fill="#ffffff" class="dust-a"/>
+      <circle cx="688" cy="186" r="1.2" fill="#7dd3fc" class="dust-a"/>
+      <circle cx="318" cy="198" r="1.0" fill="#cbd5e1" class="dust-a"/>
+    </g>
 
-    <!-- Author Attribution -->
-    <text x="664" y="124" text-anchor="end" font-family="'Georgia', 'Times New Roman', serif" font-size="15.5" font-style="italic" fill="#e6c86e" letter-spacing="1.2">
+    <!-- Editorial 5-Star Row (Top-Left, Soft Frosted Glow Like Poster) -->
+    <g transform="translate(34, 34)" fill="#e2e8f0" fill-opacity="0.7" filter="url(#starBlur)">
+      <polygon points="0,-5 1.3,-1.5 5,-1.5 2,1 3.1,4.5 0,2.4 -3.1,4.5 -2,1 -5,-1.5 -1.3,-1.5"/>
+      <polygon transform="translate(19, 0)" points="0,-5 1.3,-1.5 5,-1.5 2,1 3.1,4.5 0,2.4 -3.1,4.5 -2,1 -5,-1.5 -1.3,-1.5"/>
+      <polygon transform="translate(38, 0)" points="0,-5 1.3,-1.5 5,-1.5 2,1 3.1,4.5 0,2.4 -3.1,4.5 -2,1 -5,-1.5 -1.3,-1.5"/>
+      <polygon transform="translate(57, 0)" points="0,-5 1.3,-1.5 5,-1.5 2,1 3.1,4.5 0,2.4 -3.1,4.5 -2,1 -5,-1.5 -1.3,-1.5"/>
+      <polygon transform="translate(76, 0)" points="0,-5 1.3,-1.5 5,-1.5 2,1 3.1,4.5 0,2.4 -3.1,4.5 -2,1 -5,-1.5 -1.3,-1.5"/>
+    </g>
+
+    <!-- ================= CENTER EDITORIAL TYPOGRAPHY ================= -->
+    <!-- Tall Chrome-Faceted "DIAMONDS" -->
+    <g transform="translate(380, 118)">
+      <!-- Subtle cold drop glow -->
+      <text x="0" y="0" text-anchor="middle" font-family="'Impact', 'Arial Narrow', 'Arial Black', sans-serif" font-size="82" font-weight="900" letter-spacing="8" fill="#7dd3fc" fill-opacity="0.12" transform="translate(0, 3)">DIAMONDS</text>
+      <!-- Faceted chrome lettering -->
+      <text x="0" y="0" text-anchor="middle" font-family="'Impact', 'Arial Narrow', 'Arial Black', sans-serif" font-size="82" font-weight="900" letter-spacing="8" fill="url(#chromeLetters)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="0.7">DIAMONDS</text>
+    </g>
+
+    <!-- Sharp 4-Point Lens-Flare Diamond Glints on the Chrome Letters -->
+    <g class="flare-1" transform="translate(242, 76)" filter="url(#flareGlow)">
+      <path d="M 0,-18 L 1.4,-1.8 L 18,0 L 1.4,1.8 L 0,18 L -1.4,1.8 L -18,0 L -1.4,-1.8 Z" fill="#ffffff"/>
+      <path d="M -9,-9 L 9,9 M 9,-9 L -9,9" stroke="#7dd3fc" stroke-width="0.9" stroke-opacity="0.7"/>
+    </g>
+    <g class="flare-2" transform="translate(546, 56)" filter="url(#flareGlow)">
+      <path d="M 0,-21 L 1.6,-2 L 22,0 L 1.6,2 L 0,21 L -1.6,2 L -22,0 L -1.6,-2 Z" fill="#ffffff"/>
+      <path d="M -11,-11 L 11,11 M 11,-11 L -11,11" stroke="#7dd3fc" stroke-width="1" stroke-opacity="0.8"/>
+    </g>
+
+    <!-- "∞   ARE  FOREVER" Lockup -->
+    <g transform="translate(0, 154)">
+      <!-- Crisp Geometric Infinity Symbol -->
+      <path d="M 244,-6 C 244,-13 255,-13 261,-6 C 267,1 278,1 278,-6 C 278,-13 267,-13 261,-6 C 255,1 244,1 244,-6 Z" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+
+      <text x="296" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4.5" fill="#f8fafc">
+        ARE
+      </text>
+      <text x="366" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-style="italic" font-weight="700" letter-spacing="4.5" fill="#7dd3fc">
+        FOREVER
+      </text>
+    </g>
+
+    <!-- Editorial Author Attribution -->
+    <text x="722" y="204" text-anchor="end" font-family="'Georgia', 'Times New Roman', serif" font-size="14" font-style="italic" fill="#cbd5e1" fill-opacity="0.85" letter-spacing="1.6">
       — Alexander Gumuchian
     </text>
+
+    <!-- Subtle Analog Film Grain Overlay -->
+    <rect x="0" y="0" width="760" height="236" filter="url(#filmGrain)" pointer-events="none"/>
   </g>
 
-  <!-- Crisp Outer Border & Subtle Corner Brackets -->
-  <rect x="1" y="1" width="718" height="154" rx="12" fill="none" stroke="#242934" stroke-width="1.2"/>
-  <path d="M 14,1 L 12,1 Q 1,1 1,12 L 1,14" fill="none" stroke="#d4af37" stroke-width="1.6"/>
-  <path d="M 706,155 L 708,155 Q 719,155 719,144 L 719,142" fill="none" stroke="#f43f8e" stroke-width="1.6"/>
+  <!-- Crisp Outer Hairline Frame -->
+  <rect x="1" y="1" width="758" height="234" rx="10" fill="none" stroke="#252c36" stroke-width="1.2"/>
 </svg>
