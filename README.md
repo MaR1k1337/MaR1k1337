@@ -23,7 +23,7 @@ _MaR1k1337:
     ret
 ```
 
----
+## ⚔️ Tech Stack
 
 <div align="center">
 
@@ -46,28 +46,32 @@ _MaR1k1337:
 
 </div>
 
----
+## 🔥 GitHub Stats
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaR1k1337/MaR1k1337/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MaR1k1337/MaR1k1337/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/MaR1k1337/MaR1k1337/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MaR1k1337&theme=dark&hide_border=true&background=0d1117&ring=f43f8e&fire=f5d061&currStreakLabel=f5d061&sideLabels=e6edf3&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" alt="MaR1k1337 GitHub Streak" />
 </div>
 
----
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaR1k1337/MaR1k1337/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MaR1k1337/MaR1k1337/output/github-contribution-grid-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/MaR1k1337/MaR1k1337/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+## 🌌 3D Contribution Graph
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" width="100%" />
 </div>
 
----
+## 💎 Quote
 
 <div align="center">
-  <img src="./assets/quote.svg" alt="Diamonds are forever" width="680" />
+  <img src="./assets/quote.svg" alt="Diamonds are forever — Alexander Gumuchian" width="720" />
 </div>
 
 <br />
