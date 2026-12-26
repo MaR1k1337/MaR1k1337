@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" alt="MaR1k1337" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1100&color=7DD3FC&center=true&vCenter=true&width=480&lines=C%23+%2F+ASP.NET+Core+%26+Python+Developer;Learning+Windows+Driver+Development;3D+Modeling+in+Blender;09.02.07+%2F%2F+Open+to+Work" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1100&color=7DD3FC&center=true&vCenter=true&width=480&lines=C%23+%2F+ASP.NET+Core+%26+Python+Developer;Learning+Windows+Driver+Development;3D+Modeling+in+Blender;09.02.07" alt="Typing SVG" />
   </a>
 </div>
 
@@ -77,7 +77,7 @@ _MaR1k1337:
 ## 💎 Quote
 
 <div align="center">
-  <img src="./assets/quote.svg" alt="Diamonds are forever — Alexander Gumuchian" width="760" />
+  <img src="./assets/quote.svg" alt="Diamonds are forever — Alexander Gumuchian" width="680" />
 </div>
 
 <br />
